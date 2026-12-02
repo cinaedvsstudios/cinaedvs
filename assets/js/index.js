@@ -98,6 +98,14 @@
               <div class="app-media organon-media extensions-media">
                 <img class="organon-logo" src="assets/img/cinaedvs/cinaedvs-lion-round.png" alt="CINAEDVS Studios lion crest">
               </div>
+              <h3>CINAEDVS File Rescue</h3>
+              <p>Recover missing Blender textures and external assets with the new guided Simple Mode and detailed Advanced Mode. Windows x64.</p>
+              <a class="action gold" href="file-rescue.html">Discover File Rescue</a>
+            </article>
+            <article class="app-card">
+              <div class="app-media organon-media extensions-media">
+                <img class="organon-logo" src="assets/img/cinaedvs/cinaedvs-lion-round.png" alt="CINAEDVS Studios lion crest">
+              </div>
               <h3>Blender Extensions</h3>
               <p>Find published CINAEDVS Studios Blender extensions and add-ons on the Blender Extensions platform.</p>
               <a class="action gold" href="https://extensions.blender.org/author/81396/" target="_blank" rel="noopener">View Blender Extensions</a>
@@ -125,8 +133,8 @@
           margin-inline: auto;
         }
         .extensions-grid {
-          grid-template-columns: minmax(0, 1fr);
-          width: min(430px, 100%);
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          width: min(920px, 100%);
           margin-inline: auto;
         }
         .game-media img {
