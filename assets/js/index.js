@@ -106,6 +106,14 @@
               <div class="app-media organon-media extensions-media">
                 <img class="organon-logo" src="assets/img/cinaedvs/cinaedvs-lion-round.png" alt="CINAEDVS Studios lion crest">
               </div>
+              <h3>CINAEDVS Render Profiles</h3>
+              <p>Capture, customise and reuse Cycles and EEVEE render settings. In development for Blender 5.2+ / Windows x64.</p>
+              <a class="action gold" href="render-profiles.html">Discover Render Profiles</a>
+            </article>
+            <article class="app-card">
+              <div class="app-media organon-media extensions-media">
+                <img class="organon-logo" src="assets/img/cinaedvs/cinaedvs-lion-round.png" alt="CINAEDVS Studios lion crest">
+              </div>
               <h3>Blender Extensions</h3>
               <p>Find published CINAEDVS Studios Blender extensions and add-ons on the Blender Extensions platform.</p>
               <a class="action gold" href="https://extensions.blender.org/author/81396/" target="_blank" rel="noopener">View Blender Extensions</a>
@@ -133,8 +141,8 @@
           margin-inline: auto;
         }
         .extensions-grid {
-          grid-template-columns: repeat(2, minmax(0, 1fr));
-          width: min(920px, 100%);
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          width: min(1120px, 100%);
           margin-inline: auto;
         }
         .game-media img {
