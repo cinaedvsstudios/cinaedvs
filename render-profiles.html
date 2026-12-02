@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CINAEDVS Render Profiles | Blender Render Settings Manager</title>
+  <meta name="description" content="Save, organise and reuse Cycles and EEVEE render settings with CINAEDVS Render Profiles, a Blender extension in development.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://cinaedvsstudios.github.io/cinaedvs/render-profiles.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CINAEDVS Render Profiles">
+  <meta property="og:description" content="Capture, compare and reuse Blender render configurations.">
+  <meta property="og:url" content="https://cinaedvsstudios.github.io/cinaedvs/render-profiles.html">
+  <meta property="og:image" content="https://cinaedvsstudios.github.io/cinaedvs/assets/img/cinaedvs/cinaedvs-lion-round.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="assets/css/index.css">
+  <style>
+    .profiles-nav { background:linear-gradient(90deg,#070707,#26231f);color:#fbfaf7;border-bottom:1px solid #ac8c63;padding:12px clamp(16px,4vw,48px);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap }
+    .profiles-brand {display:flex;align-items:center;gap:12px;text-decoration:none;font:700 1rem Georgia,serif;letter-spacing:.13em}
+    .profiles-brand img {width:46px;height:46px;object-fit:contain}
+    .profiles-main {width:min(1120px,calc(100% - 32px));margin:28px auto 48px;display:grid;gap:22px}
+    .profiles-panel {position:relative;border-radius:var(--radius-xl);padding:clamp(28px,5vw,58px);box-shadow:var(--soft-shadow)}
+    .profiles-panel h1 {max-width:none;font-size:clamp(2.4rem,5vw,4.6rem)}
+    .profiles-panel h2 {font-size:clamp(1.7rem,3vw,2.65rem);margin-bottom:16px}
+    .profiles-panel h3 {font-size:1.35rem;margin:0 0 8px}
+    .profiles-panel p,.profiles-panel li {line-height:1.65}
+    .profiles-panel .lede {font-size:1.15rem;max-width:780px}
+    .profiles-actions {display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+    .profiles-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .profiles-tile {background:rgba(255,255,255,.65);border:1px solid rgba(74,60,49,.19);border-radius:18px;padding:20px}
+    .profiles-tile p {margin:0}
+    .profiles-panel ul {padding-left:22px;display:grid;gap:7px}
+    .profiles-panel details {border-top:1px solid rgba(74,60,49,.2);padding:16px 0}
+    .profiles-panel summary {font-weight:750;cursor:pointer}
+    .profiles-note {border-left:3px solid var(--gold);padding-left:16px}
+    .profiles-status {font-size:.86rem;font-weight:650;color:#594b3b}
+    .profiles-footer {background:#15130f;color:#f2eee8;text-align:center;padding:24px}
+    @media(max-width:680px){.profiles-grid{grid-template-columns:1fr}.profiles-nav .action{font-size:.62rem}.profiles-panel{padding:30px 24px}}
+  </style>
+</head>
+<body>
+  <header class="profiles-nav">
+    <a class="profiles-brand" href="index.html"><img src="assets/img/cinaedvs/cinaedvs-lion-round.png" alt="">CINAEDVS STUDIOS</a>
+    <a class="action gold" href="index.html#extensions-addons">Back to Extensions &amp; Add-ons</a>
+  </header>
+  <main class="profiles-main">
+    <section class="profiles-panel marble-card roman-border">
+      <p class="eyebrow">Blender Extensions &amp; Add-ons</p>
+      <h1>CINAEDVS Render Profiles</h1>
+      <p class="lede">Save and reuse render configurations without adjusting dozens of settings every time. Switch between general quality presets, scene-specific configurations and your own named profiles for Cycles and EEVEE.</p>
+      <p class="profiles-status">In development · Initial candidate targets Blender 5.2+ / Windows x64 · GPL-3.0-or-later</p>
+      <p class="profiles-status">Native Blender testing and official publication are pending. Presets are research-informed starting points, not benchmarked guarantees.</p>
+      <div class="profiles-actions"><a class="action gold" href="#getting-started">How it works</a><a class="action gold" href="https://extensions.blender.org/author/81396/" target="_blank" rel="noopener">Blender Extensions</a><a class="action gold" href="https://github.com/cinaedvsstudios/cinaedvs-blender/issues" target="_blank" rel="noopener">Report an issue</a></div>
+    </section>
+    <section class="profiles-panel marble-card roman-border" id="getting-started">
+      <p class="eyebrow">Profile Library</p><h2>Three ways to find your settings</h2>
+      <p>In the initial development build, open Render Properties and expand CINAEDVS Render Profiles. Filter the library by render engine and, for Cycles, CPU or GPU. Selecting a profile does not apply its settings until you choose Load Profile.</p>
+      <div class="profiles-grid">
+        <article class="profiles-tile"><h3>Standard profiles</h3><p>Draft, Low, Medium, High and Ultra: five general-purpose quality starting points for each engine.</p></article>
+        <article class="profiles-tile"><h3>Specialist library</h3><p>Browse scene-specific candidates for animation, lighting, characters, materials, environments and performance.</p></article>
+        <article class="profiles-tile"><h3>Custom profiles</h3><p>Capture your current scene settings or clone a factory profile, edit its values and save it under your own nickname.</p></article>
+        <article class="profiles-tile"><h3>Contextual helper</h3><p>Explore explanations of supported settings, including their purpose and quality or performance trade-offs. The initial helper is still being developed.</p></article>
+      </div>
+    </section>
+    <section class="profiles-panel marble-card roman-border">
+      <p class="eyebrow">Workflow</p><h2>Capture, customise and reuse</h2>
+      <ul><li>Choose an engine, device filter and a profile, or capture the settings already in your scene.</li><li>Clone a protected factory preset before modifying its saved values.</li><li>Load the selected settings, reload the saved values or restore previous settings.</li><li>Keep custom profiles available across projects using local storage and JSON import/export.</li></ul>
+      <p class="profiles-note">The initial implementation is not yet a tested public release. Available settings vary by Blender version, render engine and hardware; scene-specific results can differ.</p>
+    </section>
+    <section class="profiles-panel marble-card roman-border">
+      <p class="eyebrow">Support &amp; compatibility</p><h2>Help and issue reporting</h2>
+      <p>Initial development targets Blender 5.2 and Windows x64. Additional platforms and versions require verification. The extension is not currently advertised as an approved or downloadable release.</p>
+      <p>Use the shared public issue tracker for actual problems and feedback. Prefix reports with [Render Profiles], include the extension and Blender versions, operating system and reproduction steps, and remove private project information.</p>
+      <div class="profiles-actions"><a class="action gold" href="https://github.com/cinaedvsstudios/cinaedvs-blender/issues" target="_blank" rel="noopener">Public issue tracker</a><a class="action gold" href="https://extensions.blender.org/author/81396/" target="_blank" rel="noopener">Official Blender listings</a></div>
+    </section>
+  </main>
+  <footer class="profiles-footer">Developed by CINAEDVS Studios · <a href="index.html#extensions-addons">Extensions &amp; Add-ons</a></footer>
+</body>
+</html>
