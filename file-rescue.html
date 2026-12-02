@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CINAEDVS File Rescue | Blender Missing File Recovery</title>
+  <meta name="description" content="Recover missing Blender textures and external assets with CINAEDVS File Rescue. Guided Simple mode, advanced matching, previews and controlled recovery for Windows.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://cinaedvsstudios.github.io/cinaedvs/file-rescue.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CINAEDVS File Rescue">
+  <meta property="og:description" content="Find, review and recover missing external Blender files.">
+  <meta property="og:url" content="https://cinaedvsstudios.github.io/cinaedvs/file-rescue.html">
+  <meta property="og:image" content="https://cinaedvsstudios.github.io/cinaedvs/assets/img/cinaedvs/cinaedvs-lion-round.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="assets/css/index.css">
+  <style>
+    .rescue-nav { background:linear-gradient(90deg,#070707,#26231f);color:#fbfaf7;border-bottom:1px solid #ac8c63;padding:12px clamp(16px,4vw,48px);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap }
+    .rescue-brand {display:flex;align-items:center;gap:12px;text-decoration:none;font:700 1rem Georgia,serif;letter-spacing:.13em}
+    .rescue-brand img {width:46px;height:46px;object-fit:contain}
+    .rescue-main {width:min(1120px,calc(100% - 32px));margin:28px auto 48px;display:grid;gap:22px}
+    .rescue-panel {position:relative;border-radius:var(--radius-xl);padding:clamp(28px,5vw,58px);box-shadow:var(--soft-shadow)}
+    .rescue-panel h1 {max-width:none;font-size:clamp(2.4rem,5vw,4.6rem)}
+    .rescue-panel h2 {font-size:clamp(1.7rem,3vw,2.65rem);margin-bottom:16px}
+    .rescue-panel h3 {font-size:1.35rem;margin:0 0 8px}
+    .rescue-panel p,.rescue-panel li {line-height:1.65}
+    .rescue-panel .lede {font-size:1.15rem;max-width:780px}
+    .rescue-actions {display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+    .rescue-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .rescue-tile {background:rgba(255,255,255,.65);border:1px solid rgba(74,60,49,.19);border-radius:18px;padding:20px}
+    .rescue-tile p {margin:0}
+    .rescue-panel ul {padding-left:22px;display:grid;gap:7px}
+    .rescue-panel details {border-top:1px solid rgba(74,60,49,.2);padding:16px 0}
+    .rescue-panel summary {font-weight:750;cursor:pointer}
+    .rescue-note {border-left:3px solid var(--gold);padding-left:16px}
+    .rescue-status {font-size:.86rem;font-weight:650;color:#594b3b}
+    .rescue-footer {background:#15130f;color:#f2eee8;text-align:center;padding:24px}
+    @media(max-width:680px){.rescue-grid{grid-template-columns:1fr}.rescue-nav .action{font-size:.62rem}.rescue-panel{padding:30px 24px}}
+  </style>
+</head>
+<body>
+  <header class="rescue-nav">
+    <a class="rescue-brand" href="index.html"><img src="assets/img/cinaedvs/cinaedvs-lion-round.png" alt="">CINAEDVS STUDIOS</a>
+    <a class="action gold" href="index.html#extensions-addons">Back to Extensions &amp; Add-ons</a>
+  </header>
+  <main class="rescue-main">
+    <section class="rescue-panel marble-card roman-border">
+      <p class="eyebrow">Blender Extensions &amp; Add-ons</p>
+      <h1>CINAEDVS File Rescue</h1>
+      <p class="lede">Find, review and recover missing external files in Blender after moving projects, asset libraries or drives. Recover hundreds of references in bulk, or inspect individual suggested replacements.</p>
+      <p class="rescue-status">Blender 5.0+ · Windows x64 · GPL-3.0-or-later</p>
+      <p class="rescue-status">The revised extension has been prepared for Blender Extensions review. Check the official platform for availability.</p>
+      <div class="rescue-actions">
+        <a class="action gold" href="https://extensions.blender.org/author/81396/" target="_blank" rel="noopener">Blender Extensions</a>
+        <a class="action gold" href="#getting-started">Getting started</a>
+        <a class="action gold" href="https://github.com/cinaedvsstudios/cinaedvs-blender/issues" target="_blank" rel="noopener">Report an issue</a>
+      </div>
+    </section>
+    <section class="rescue-panel marble-card roman-border" id="getting-started">
+      <p class="eyebrow">Simple Mode</p>
+      <h2>Four steps to recovery</h2>
+      <p>Open the 3D Viewport sidebar with <strong>N</strong>, select the <strong>CINAEDVS</strong> tab and click <strong>Launch</strong>.</p>
+      <div class="rescue-grid">
+        <article class="rescue-tile"><p class="eyebrow">Step 01</p><h3>Detect</h3><p>Check available external references, packed and internal assets, and missing files. Packed assets already reside inside the project and do not need an external search.</p></article>
+        <article class="rescue-tile"><p class="eyebrow">Step 02</p><h3>Search</h3><p>Choose a source folder, set automatic filename matching options and start the search. The default automatic similarity threshold is 80%.</p></article>
+        <article class="rescue-tile"><p class="eyebrow">Step 03</p><h3>Review</h3><p>Automatically select eligible matches in bulk, switch between result categories, preview candidates, or browse for a replacement manually.</p></article>
+        <article class="rescue-tile"><p class="eyebrow">Step 04</p><h3>Recover</h3><p>Review selected replacements, optionally back up the existing saved project, and click Recover &amp; Save to apply the selected paths.</p></article>
+      </div>
+    </section>
+    <section class="rescue-panel marble-card roman-border">
+      <p class="eyebrow">Advanced Mode</p><h2>More control when you need it</h2>
+      <p>Switch to the advanced workspace for manual folder browsing, file-type filters, individual candidate selection, drive searches and bulk matching. Both modes share the same recovery session, so switching views does not require another scan.</p>
+      <div class="rescue-grid">
+        <article class="rescue-tile"><h3>Automatic matching</h3><p>Unique exact filenames and adjustable fuzzy filename matching. Equal-score matches can be reviewed or selected automatically if you enable that option.</p></article>
+        <article class="rescue-tile"><h3>Visual inspection</h3><p>Preview suggested images, cycle through candidates, inspect linked objects and view isolated Solid or Material object previews.</p></article>
+        <article class="rescue-tile"><h3>Controlled recovery</h3><p>Review, remove or discard selections before saving. Close and reopen File Rescue while the current recovery session remains active.</p></article>
+        <article class="rescue-tile"><h3>Search and diagnostics</h3><p>Cancellable subprocess scanning, configurable limits, progress feedback and built-in scanner self-tests.</p></article>
+      </div>
+    </section>
+    <section class="rescue-panel marble-card roman-border">
+      <p class="eyebrow">User Guide</p><h2>Things to know</h2>
+      <details><summary>What files are supported?</summary><p>Missing textures, images, linked files, audio, fonts, caches and other supported external references. The project inventory counts supported asset references rather than every Blender datablock.</p></details>
+      <details><summary>What do similarity percentages mean?</summary><p>Scores compare filenames, not image contents. Check ambiguous or generic filenames before applying replacements. UDIM and sequence paths require manual verification.</p></details>
+      <details><summary>How far does a search go?</summary><p>Default settings search up to six child-folder levels and 100,000 files, retain up to eight fuzzy candidates at a minimum similarity of 56%, and cap drive results at 32. Limits and inaccessible folders may exclude candidates. Lowering the threshold below retained results requires another search.</p></details>
+      <details><summary>Does matching modify my project?</summary><p>No external paths change until Recover &amp; Save. That action saves the entire open project, including unsaved edits. The optional backup copies the last saved .blend, not unsaved changes. Save As first if necessary.</p></details>
+      <details><summary>Can I close the dialog and come back?</summary><p>Close and Cancel keep the temporary recovery session, as do Back, Next and mode switching. Loading another project or disabling the extension ends the session.</p></details>
+      <details><summary>How do linked-object previews work?</summary><p>Show All Linked Objects lists uses of the selected reference in the active scene. Select an object to preview it in a temporary scene. Solid and Material modes, rotation and zoom are available. Complex previews may use substantial memory; save first. A warning cannot prevent all crashes.</p></details>
+      <details><summary>How do I install or update?</summary><p>Use Blender's Extensions preferences. For local installations, the Install Update from ZIP shortcut invokes Blender's own installer; it does not download updates automatically. Repository installations use Blender's standard update process.</p></details>
+      <details><summary>What permissions are needed?</summary><p>File access supports local scanning, previews, backups and saving the repaired project. Requested clipboard actions copy paths and diagnostic logs. The scanner does not use network services.</p></details>
+    </section>
+    <section class="rescue-panel marble-card roman-border">
+      <p class="eyebrow">Support &amp; compatibility</p><h2>Help and issue reporting</h2>
+      <p>Windows x64, Blender 5.0 or later as declared by the extension. Developer testing has been conducted on Blender 5.2.1 under Windows. No additional Python dependencies are required.</p>
+      <p>Use the public GitHub issue tracker to report a problem. Include your Blender version, operating system, extension version and steps to reproduce it. The Settings panel includes Run Test and Copy Test Log for scanner troubleshooting. Remove private file paths from logs before sharing.</p>
+      <div class="rescue-actions"><a class="action gold" href="https://github.com/cinaedvsstudios/cinaedvs-blender/issues" target="_blank" rel="noopener">Public issue tracker</a><a class="action gold" href="https://extensions.blender.org/author/81396/" target="_blank" rel="noopener">Official Blender listings</a></div>
+    </section>
+  </main>
+  <footer class="rescue-footer">Developed by CINAEDVS Studios · <a href="index.html#extensions-addons">Extensions &amp; Add-ons</a></footer>
+</body>
+</html>
